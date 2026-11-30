@@ -12,29 +12,23 @@ const PAUSE_GH = "https://github.com/JordanAlbayrak/BrightPause";
 const QUEUE_WEB = "https://brightqueue.vercel.app";
 const PAUSE_GET = STORE_LIVE ? STORE : PAUSE_GH;
 
-const icons = {
-  light: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></svg>`,
-  calm: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M10 9.5v5M14 9.5v5"/></svg>`,
-  plain: `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>`,
-};
-
 const t = {
   en: {
-    title: "BrightSuite: free apps for body and mind",
-    description: "Free apps for body and mind: BrightPause and BrightQueue.",
+    title: "BrightSuite: BrightPause and BrightQueue",
+    description: "BrightPause, a break reminder for Windows, and BrightQueue, short lessons and quizzes. Both free.",
     h1: "Log off better than you logged on.",
     lead: "Free apps that make screen time lighter on your body and mind.",
     seeApps: "See the apps",
     get: STORE_LIVE ? "Get it from Microsoft Store" : "Coming to the Microsoft Store",
     stageAlt: "BrightPause settings on a Windows desktop, its heads-up notice in the corner with Snooze and Skip, and a BrightQueue lesson on a phone.",
     appsH: "The apps",
-    appsLead: "Two so far.",
+    appsLead: "Two so far. I make them on my own, for fun.",
     more: "How it works",
     privacy: "Privacy",
     pause: {
       tag: "Windows",
       version: "Version 1.0.0",
-      pitch: "A calm break reminder for Windows.",
+      pitch: "A break reminder for Windows.",
       source: "Source code",
       tryIt: "Try a 20-second break",
       dlgKicker: "Eye break · 20 seconds",
@@ -43,9 +37,9 @@ const t = {
       dlgDone: "Nice. Your eyes say thank you.",
       dlgClose: "Back to the page",
       features: [
-        ["headsup", "A heads-up, never a surprise", "Ten seconds before a break (thirty before a movement break), a small notice appears in the corner with Snooze and Skip. It never interrupts your typing, so you can finish your sentence.", "The BrightPause heads-up notice: \"Short break in 9 seconds\", with Snooze 2 min and Skip buttons."],
-        ["break", "Rest your eyes, then move", "Every 20 minutes a calm 20-second break covers your screens: look far away, blink, roll your shoulders. Every third break is a 5-minute movement break. Each one shows a short message, a tip with its source, or a small challenge.", "A BrightPause eye break: \"Look far away\", with a 20-second countdown, a source link, and Postpone and Skip buttons."],
-        ["settings", "Stays out of your way", "Breaks wait while another app uses your microphone for a call, or while a game, a video or another app is full screen. Five minutes away from the keyboard counts as a break. No account, no network, and your settings stay on your PC.", "BrightPause settings: breaks taken today, a week of counts, pause buttons and the break timing options."],
+        ["headsup", "A heads-up first", "Ten seconds before a break (thirty before a movement break), a small notice appears in the corner with Snooze and Skip. You can keep typing.", "The BrightPause heads-up notice: \"Short break in 9 seconds\", with Snooze 2 min and Skip buttons."],
+        ["break", "Rest your eyes, then move", "Every 20 minutes a 20-second break covers your screens: look far away, blink, roll your shoulders. Every third break is a 5-minute movement break. Each one shows a short message, a tip with its source, or a small challenge.", "A BrightPause eye break: \"Look far away\", with a 20-second countdown, a source link, and Postpone and Skip buttons."],
+        ["settings", "Stays out of your way", "Breaks wait while another app uses your microphone for a call, or while a game, a video or another app is full screen. Five minutes away from the keyboard counts as a break.", "BrightPause settings: breaks taken today, a week of counts, pause buttons and the break timing options."],
       ],
     },
     queue: {
@@ -63,30 +57,23 @@ const t = {
       ],
       note: "Screenshots use demo lessons.",
     },
-    prinH: "Made the same way",
-    prinLead: "A few rules every Bright app follows.",
-    prin: [
-      ["light", "Light", "Small and quick. Nothing heavy to install, nothing running for no reason."],
-      ["calm", "Calm", "No pop-ups that grab your keyboard, no ads, nothing that asks for more of your time than the task needs."],
-      ["plain", "Plain about data", "No ad trackers, and each app tells you in plain words what it does with your data."],
-    ],
   },
   fr: {
-    title: "BrightSuite : des apps gratuites pour le corps et l'esprit",
-    description: "Des apps gratuites pour le corps et l'esprit : BrightPause et BrightQueue.",
+    title: "BrightSuite : BrightPause et BrightQueue",
+    description: "BrightPause, un rappel de pause pour Windows, et BrightQueue, de courtes leçons et des quiz. Les deux sont gratuits.",
     h1: "Quittez l'écran en meilleure forme qu'en arrivant.",
     lead: "Des apps gratuites qui allègent le temps d'écran pour le corps et l'esprit.",
     seeApps: "Voir les apps",
     get: STORE_LIVE ? "Obtenir du Microsoft Store" : "Bientôt sur Microsoft Store",
     stageAlt: "Les réglages de BrightPause sur un bureau Windows, son avis dans le coin avec les boutons Reporter et Ignorer, et une leçon de BrightQueue sur un téléphone.",
     appsH: "Les apps",
-    appsLead: "Deux pour l'instant.",
+    appsLead: "Deux pour l'instant. Je les fais en solo, pour le plaisir.",
     more: "Comment ça marche",
     privacy: "Confidentialité",
     pause: {
       tag: "Windows",
       version: "Version 1.0.0",
-      pitch: "Un rappel de pause tout en douceur pour Windows.",
+      pitch: "Un rappel de pause pour Windows.",
       source: "Code source",
       tryIt: "Essayer une pause de 20 secondes",
       dlgKicker: "Pause visuelle · 20 secondes",
@@ -95,9 +82,9 @@ const t = {
       dlgDone: "Bravo. Vos yeux vous disent merci.",
       dlgClose: "Retour à la page",
       features: [
-        ["headsup", "Un avis, jamais une surprise", "Dix secondes avant une pause (trente avant une pause active), un petit avis apparaît dans le coin avec Reporter et Ignorer. Il n'interrompt jamais votre frappe : vous pouvez finir votre phrase.", "L'avis de BrightPause avant une pause, avec les boutons Reporter et Ignorer (capture en anglais)."],
-        ["break", "Reposer les yeux, puis bouger", "Toutes les 20 minutes, une pause calme de 20 secondes couvre vos écrans : regarder au loin, cligner des yeux, rouler les épaules. Une pause sur trois est une pause active de 5 minutes. Chacune affiche un court message, un conseil avec sa source ou un petit défi.", "Une pause visuelle de BrightPause : « Regardez au loin », avec un compte à rebours de 20 secondes, un lien vers la source, et les boutons Reporter et Ignorer."],
-        ["settings", "Reste discret", "Les pauses attendent quand une autre app utilise votre micro pour un appel, ou quand un jeu, une vidéo ou une autre app est en plein écran. Cinq minutes loin du clavier comptent comme une pause. Pas de compte, aucun accès réseau, et vos réglages restent sur votre PC.", "Les réglages de BrightPause : les pauses prises aujourd'hui, le compte de la semaine, les boutons de mise en pause et le rythme des pauses."],
+        ["headsup", "Un avis d'abord", "Dix secondes avant une pause (trente avant une pause active), un petit avis apparaît dans le coin avec Reporter et Ignorer. Vous pouvez continuer à taper.", "L'avis de BrightPause avant une pause, avec les boutons Reporter et Ignorer (capture en anglais)."],
+        ["break", "Reposer les yeux, puis bouger", "Toutes les 20 minutes, une pause de 20 secondes couvre vos écrans : regarder au loin, cligner des yeux, rouler les épaules. Une pause sur trois est une pause active de 5 minutes. Chacune affiche un court message, un conseil avec sa source ou un petit défi.", "Une pause visuelle de BrightPause : « Regardez au loin », avec un compte à rebours de 20 secondes, un lien vers la source, et les boutons Reporter et Ignorer."],
+        ["settings", "Reste discret", "Les pauses attendent quand une autre app utilise votre micro pour un appel, ou quand un jeu, une vidéo ou une autre app est en plein écran. Cinq minutes loin du clavier comptent comme une pause.", "Les réglages de BrightPause : les pauses prises aujourd'hui, le compte de la semaine, les boutons de mise en pause et le rythme des pauses."],
       ],
     },
     queue: {
@@ -115,13 +102,6 @@ const t = {
       ],
       note: "Captures avec des leçons de démonstration. L'app est en anglais pour l'instant.",
     },
-    prinH: "Conçues de la même façon",
-    prinLead: "Quelques règles que suit chaque app Bright.",
-    prin: [
-      ["light", "Légères", "Petites et rapides. Rien de lourd à installer, rien qui tourne pour rien."],
-      ["calm", "Tranquilles", "Pas de fenêtre qui vole le clavier, pas de pub, rien qui demande plus de temps que la tâche n'en a besoin."],
-      ["plain", "Claires sur les données", "Aucun traqueur publicitaire, et chaque app dit en mots simples ce qu'elle fait de vos données."],
-    ],
   },
 };
 
@@ -213,13 +193,6 @@ function home(lang) {
     <div class="fact" data-facts="${s.queue.facts.join("|")}"><span class="fact-label">${s.queue.factLabel}</span><p class="fact-text" aria-live="polite">${s.queue.facts[0]}</p><button class="fact-next" type="button" hidden>${s.queue.factNext}</button></div></div>
   ${s.queue.features.map(([k, h, p, alt], i) => feature(i, h, p, `<div class="frame tall">${themed(k, alt, FEAT_SIZES)}</div>`)).join("")}
   <p class="caption">${s.queue.note}</p>
-</div></section>
-
-<section class="section" aria-labelledby="prin-h"><div class="wrap">
-  <div class="section-head"><h2 id="prin-h">${s.prinH}</h2><p>${s.prinLead}</p></div>
-  <div class="principles">
-    ${s.prin.map(([i, h, d]) => `<div><div class="icon-dot">${icons[i]}</div><h3>${h}</h3><p>${d}</p></div>`).join("\n    ")}
-  </div>
 </div></section>`;
 }
 
@@ -239,7 +212,7 @@ export const pages = [
   { lang: "en", path: "/", alt: "/fr/", title: t.en.title, description: t.en.description, body: home("en") },
   { lang: "fr", path: "/fr/", alt: "/", title: t.fr.title, description: t.fr.description, body: home("fr") },
   ...[["en", "/pause/", "/fr/pause/", "/#brightpause", "BrightPause", "Go to BrightPause"], ["fr", "/fr/pause/", "/pause/", "/fr/#brightpause", "BrightPause", "Aller à BrightPause"],
-       ["en", "/pause/privacy/", "/fr/pause/privacy/", "/#bp-privacy", "BrightPause privacy", "Go to the BrightPause privacy policy"], ["fr", "/fr/pause/privacy/", "/pause/privacy/", "/fr/#bp-privacy", "Confidentialité de BrightPause", "Aller à la politique de confidentialité de BrightPause"],
+       ["en", "/pause/privacy/", "/fr/pause/privacy/", "/#bp-privacy", "BrightPause privacy", "Go to BrightPause privacy"], ["fr", "/fr/pause/privacy/", "/pause/privacy/", "/fr/#bp-privacy", "Confidentialité de BrightPause", "Aller à la confidentialité de BrightPause"],
        ["en", "/queue/", "/fr/queue/", "/#brightqueue", "BrightQueue", "Go to BrightQueue"], ["fr", "/fr/queue/", "/queue/", "/fr/#brightqueue", "BrightQueue", "Aller à BrightQueue"]]
     .map(([lang, path, alt, to, name, go]) => ({ lang, path, alt, noindex: true, title: `${name}: BrightSuite`, description: name,
       head: `<meta http-equiv="refresh" content="0; url=${to}">
