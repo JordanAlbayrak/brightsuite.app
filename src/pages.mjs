@@ -9,7 +9,7 @@ export const QUEUE_PRIVACY_PUBLIC = false;
 const STORE_LIVE = true;
 const STORE = "https://apps.microsoft.com/detail/9N9B4C21TLDL";
 const PAUSE_GH = "https://github.com/JordanAlbayrak/BrightPause";
-const QUEUE_WEB = "https://brightqueue.vercel.app";
+const QUEUE_WEB = "https://queue.brightsuite.app";
 const PAUSE_GET = STORE_LIVE ? STORE : PAUSE_GH;
 
 const t = {
